@@ -2,7 +2,6 @@
   "name": "threads-api-proxy",
   "version": "0.0.0",
   "private": true,
-  "repository": "https://github.com/jschang19/threadseeker-cf-proxy-worker.git",
   "scripts": {
     "cf-deploy": "wrangler deploy",
     "dev": "wrangler dev",
